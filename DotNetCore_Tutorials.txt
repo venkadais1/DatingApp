@@ -1,0 +1,102 @@
+Check existing https certificate
+---------------------------------------
+dotnet dev-certs https --check
+
+Remove existing https certificate
+---------------------------------------
+dotnet dev-certs https --clean
+
+Check existing https certificate
+---------------------------------------
+dotnet dev-certs https ---trust
+
+Restore all nugget package references:
+----------------------------------------
+dotnet restore
+
+Install Entity framework Migrations command
+---------------------------------------------
+dotnet tool install -g dotnet-ef
+
+Create/Add Migrations:
+----------------------
+dotnet ef migrations add InitialCreate -o Data/Migratios
+
+
+Create database based on Migrations:
+-------------------------------
+dotnet ef database update
+
+To Ignore all Runtime generated files:
+--------------------------------------
+dotnet new gitignore
+
+
+The migrations will create below 3
+1. Table			- User Tables
+2. _EFMigrationsHistory		- Keep tracks with Migrations have been applied and which version of Entity Framework was used
+3. _EFMigrationsLock		- Entity Framework uses internally not for users.
+
+
+
+Entity Framework Features:
+--------------------------
+1. Querying: Can Query using Linq
+2. Change Tracking: Keep Track of query.
+3. Saving: Insert, Update, Delete, Save
+4. Concurrency: User Optimistic concurrency by default to protect overriding changes made by other user, since the data was fetched form the database.
+5. Transactions: Provides automatic Transaction management, whilst querying or saving data.
+6. Caching: Provide First Level caching out of the box, so repeated query will return data form the cache instead of hitting the database.
+7. Built-in Conventions: When I asked about the ID property needs to be named ID, bcz EF follows conventions and includes a set of default rules which automatically configure EF schema or the model that use to 	create our database. i.e.: Data Type Conventions between poco Entity class and the database schemas.
+	Ex: Primary Key Convention, Table Naming Convention, Relationship Conventions, Nullability Convention
+	
+8. Configurations: To Configure: we can override the conventions if we wish to do
+	Override: Data Annotations: [Key], [Foreign Key], [Table], [Required] can be applied to properties or classes to explicitly define mapping details.
+		  Fluent API: The OnModelCreating method in your DbContext provides a powerful way to configure your model using a fluent interface, offering more control and flexibility than data annotations.
+
+9. Migrations: Give and ability to create database schema, by run a command to generate database automatically in our db server.
+
+
+DbContext(Unity of Work):
+----------------------------
+A DbContext instance represents a session with the database and can be used to query and save instances of your entities. DbContext is a combination of the Unit Of Work and Repository patterns.
+
+
+
+Synchronous:
+--------------
+The request is going to Database the thread a request comes in is blocked until the data is returned and the request is finished.
+
+
+Asynchronous:
+----------------
+The action of going out to the database is delegated to another thread, That thread can go about the business of querying the database, and if that's a long running database query, it's not going to affect our API controller. That thread's original request came in on form servicing other request.
+
+Ex: Restaurant: 
+
+	Sync 	--> Order food Me ==> Waiter ==> Chef. (Waiter Stay's in the Kitchen Until the Chef Cooked the Food)
+	Async 	--> Order food Me ==> Waiter ==> Chef. (Waiter Take Order and pass to Chef and Take other users order, Get the food for us once it's ready)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Vidiyasaramam:
+
+Plan your days for stalls on crowed places
+
