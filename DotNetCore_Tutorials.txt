@@ -78,6 +78,17 @@ Ex: Restaurant:
 	Async 	--> Order food Me ==> Waiter ==> Chef. (Waiter Take Order and pass to Chef and Take other users order, Get the food for us once it's ready)
 
 
+Summary:
+-----------
+
+1. Create Basic Api using Dotnet CLI
+2. Controller and Endpoint
+3. Entity Framework
+4. Project Structure
+5. Configurations and Env Variables
+6. Source Control
+
+
 
 
 
