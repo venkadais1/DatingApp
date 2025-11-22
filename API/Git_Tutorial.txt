@@ -1,0 +1,5 @@
+Add existing source url if not exists or downloaded and add repo url:
+--------------------------------------------------------------------
+git remote add origin "https://github.com/venkadais1/DatingApp.git"
+
+git remote set-url origin git@github.com:venkadais1/repository.git
