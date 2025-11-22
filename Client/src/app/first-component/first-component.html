@@ -1,0 +1,21 @@
+<h1 class=" bg-origin-padding text-3xl font-bold text-amber-400">first-component works!</h1>
+<div class="card bg-base-100 shadow-xl w-1/2 pt-10 mt-10 mx-auto">
+    <h2 class="card-title text-2xl text-green-400">Members List</h2>
+    <div class="card-body">
+        <ul class="list">
+            <li *ngFor="let member of members()" class="list-row items-center">
+                <img src="Avatar.png" alt="Avatar" 
+                class="size-16 rounded-box" />
+                <div>
+                    {{ member.id }} - {{ member.displayName }} - {{ member.email }}
+                </div>
+            </li>
+        </ul>
+    </div>
+
+</div>
+
+<br />
+<div class=" container content-start">
+    <button class=" btn btn-neutral">A DaisyUI Button</button>
+</div>

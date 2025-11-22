@@ -1,0 +1,47 @@
+Angular 20
+-------------
+
+1. Angular CLI - Create and Run application
+2. How to Create new Angular App
+3. Angular project Files
+4. Angular bootstrap process
+5. Http Client Service
+6. Running app over HTTPS
+7. How to add packages using NPM
+
+
+Angular is JavaScript based framework
+
+
+Install latest stable Angular Version:
+--------------------------------------
+npm install -g @angular/cli@next
+
+
+Install Tailwindcss:
+---------------------
+1. npm install tailwindcss @tailwindcss/postcss
+2. add .postcssrc.json Files
+
+www.tailwindcss.com/docs/installation/framework-guides/angular
+
+
+
+
+Component:
+-------------
+Components are the most basic UI building block of an Angular app. An Angular app contains a tree of Angular components.
+
+Angular components are a subset of directives, always associated with a template. Unlike other directives, only one component can be instantiated for a given element in a template.
+
+
+An Angular component that provides configuration metadata that determines how the component should be processed, instantiated, and used at runtime.
+
+
+
+Bootstrap:
+-----------
+Bootstraps an instance of an Angular application and renders a standalone component as the application's root component.
+
+
+
